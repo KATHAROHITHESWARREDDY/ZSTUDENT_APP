@@ -141,6 +141,7 @@ function deleteStudent() {
 }
 
 function addMarks() {
+  if ($("marks").value === "") return showMessage("Enter marks.", "error");
   const studentId = $("marksStudentId").value.trim().toUpperCase();
   const course = $("marksCourse").value;
   const subject = $("subject").value.trim();
